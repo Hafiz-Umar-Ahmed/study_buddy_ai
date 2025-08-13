@@ -1,1 +1,1 @@
-{"flutter":{"platforms":{"dart":{"lib/firebase_options.dart":{"projectId":"study-buddy-ai-44997","configurations":{"android":"1:1049318855280:android:a72c978ab33e5c89695ab5","ios":"1:1049318855280:ios:07fa5f0d6b22e5ab695ab5","web":"1:1049318855280:web:df1bef21f2d3494f695ab5"}}},"android":{"default":{"projectId":"study-buddy-ai-44997","appId":"1:1049318855280:android:a72c978ab33e5c89695ab5","fileOutput":"android/app/google-services.json"}}}}}
+"Your firebase file"
